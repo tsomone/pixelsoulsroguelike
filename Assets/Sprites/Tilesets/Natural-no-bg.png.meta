@@ -1,0 +1,3679 @@
+fileFormatVersion: 2
+guid: 9789ccb8361d6b7469de06be2815e0da
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 350523203560889942
+    second: Natural-no-bg_0
+  - first:
+      213: -2121730801993722734
+    second: Natural-no-bg_1
+  - first:
+      213: 1260191981252878460
+    second: Natural-no-bg_2
+  - first:
+      213: 1332222182543085108
+    second: Natural-no-bg_3
+  - first:
+      213: 4415288556653917038
+    second: Natural-no-bg_4
+  - first:
+      213: 9048885605886740034
+    second: Natural-no-bg_5
+  - first:
+      213: -6302795670756777333
+    second: Natural-no-bg_6
+  - first:
+      213: 89467273241104033
+    second: Natural-no-bg_7
+  - first:
+      213: 8466048095570756495
+    second: Natural-no-bg_8
+  - first:
+      213: 4070379554476087749
+    second: Natural-no-bg_9
+  - first:
+      213: -2240517425063707980
+    second: Natural-no-bg_10
+  - first:
+      213: 5389180108549774039
+    second: Natural-no-bg_11
+  - first:
+      213: -312829059278824458
+    second: Natural-no-bg_12
+  - first:
+      213: 5309981553474342584
+    second: Natural-no-bg_13
+  - first:
+      213: 1051899595587982290
+    second: Natural-no-bg_14
+  - first:
+      213: 5425504465357630430
+    second: Natural-no-bg_15
+  - first:
+      213: -3246323761375343598
+    second: Natural-no-bg_16
+  - first:
+      213: 2290475311922032727
+    second: Natural-no-bg_17
+  - first:
+      213: -1346681067051801168
+    second: Natural-no-bg_18
+  - first:
+      213: -8221327909552802540
+    second: Natural-no-bg_19
+  - first:
+      213: -7547324256606031958
+    second: Natural-no-bg_20
+  - first:
+      213: 6038057882984317121
+    second: Natural-no-bg_21
+  - first:
+      213: -4644388358521652993
+    second: Natural-no-bg_22
+  - first:
+      213: 9153234604674854059
+    second: Natural-no-bg_23
+  - first:
+      213: 7537033676634439633
+    second: Natural-no-bg_24
+  - first:
+      213: -8707623210911570661
+    second: Natural-no-bg_25
+  - first:
+      213: -8360386128980307928
+    second: Natural-no-bg_26
+  - first:
+      213: -1058881752513052614
+    second: Natural-no-bg_27
+  - first:
+      213: 7840900737686315394
+    second: Natural-no-bg_28
+  - first:
+      213: 4189659574997404042
+    second: Natural-no-bg_29
+  - first:
+      213: -3430371741410705816
+    second: Natural-no-bg_30
+  - first:
+      213: 2365348425969357191
+    second: Natural-no-bg_31
+  - first:
+      213: -4774084969920796300
+    second: Natural-no-bg_32
+  - first:
+      213: 913115763562936974
+    second: Natural-no-bg_33
+  - first:
+      213: 1301053322953740073
+    second: Natural-no-bg_34
+  - first:
+      213: -3041967220548312869
+    second: Natural-no-bg_35
+  - first:
+      213: -1708326787685167496
+    second: Natural-no-bg_36
+  - first:
+      213: -1181697666746697893
+    second: Natural-no-bg_37
+  - first:
+      213: 8457958678470100255
+    second: Natural-no-bg_38
+  - first:
+      213: 734309549045411546
+    second: Natural-no-bg_39
+  - first:
+      213: -8413996785712988952
+    second: Natural-no-bg_40
+  - first:
+      213: -3870507746082201646
+    second: Natural-no-bg_41
+  - first:
+      213: 5441802942827749850
+    second: Natural-no-bg_42
+  - first:
+      213: -4825379953019706475
+    second: Natural-no-bg_43
+  - first:
+      213: -9129074818261077331
+    second: Natural-no-bg_44
+  - first:
+      213: 1143732042057679623
+    second: Natural-no-bg_45
+  - first:
+      213: -7541163547133735133
+    second: Natural-no-bg_46
+  - first:
+      213: 4385322089792887862
+    second: Natural-no-bg_47
+  - first:
+      213: 1330979578947035884
+    second: Natural-no-bg_48
+  - first:
+      213: 7760507579856947318
+    second: Natural-no-bg_49
+  - first:
+      213: 7506019511289808057
+    second: Natural-no-bg_50
+  - first:
+      213: 8235570417674773933
+    second: Natural-no-bg_51
+  - first:
+      213: -3234730961668372875
+    second: Natural-no-bg_52
+  - first:
+      213: -1063823099803577924
+    second: Natural-no-bg_53
+  - first:
+      213: -2018144522226378881
+    second: Natural-no-bg_54
+  - first:
+      213: -2978297273521434875
+    second: Natural-no-bg_55
+  - first:
+      213: 2508137323075372832
+    second: Natural-no-bg_56
+  - first:
+      213: -1048844502021947301
+    second: Natural-no-bg_57
+  - first:
+      213: 5746448632406821953
+    second: Natural-no-bg_58
+  - first:
+      213: -3431531225890617083
+    second: Natural-no-bg_59
+  - first:
+      213: -8202461826748894339
+    second: Natural-no-bg_60
+  - first:
+      213: 3607877000125634172
+    second: Natural-no-bg_61
+  - first:
+      213: -5267686762587918619
+    second: Natural-no-bg_62
+  - first:
+      213: -5833976683100616076
+    second: Natural-no-bg_63
+  - first:
+      213: 9038348766200332625
+    second: Natural-no-bg_64
+  - first:
+      213: -8921887665681382225
+    second: Natural-no-bg_65
+  - first:
+      213: 4239504954459522691
+    second: Natural-no-bg_66
+  - first:
+      213: 6408656715512093982
+    second: Natural-no-bg_67
+  - first:
+      213: 4114114398724234041
+    second: Natural-no-bg_68
+  - first:
+      213: -5904528469230193542
+    second: Natural-no-bg_69
+  - first:
+      213: -9133005406594892295
+    second: Natural-no-bg_70
+  - first:
+      213: -2467731466353545013
+    second: Natural-no-bg_71
+  - first:
+      213: -6199462093223783986
+    second: Natural-no-bg_72
+  - first:
+      213: -3043440417040714149
+    second: Natural-no-bg_73
+  - first:
+      213: 3247258288662316674
+    second: Natural-no-bg_74
+  - first:
+      213: -7999588569812347
+    second: Natural-no-bg_75
+  - first:
+      213: 6169900551662009489
+    second: Natural-no-bg_76
+  - first:
+      213: 829720199982164324
+    second: Natural-no-bg_77
+  - first:
+      213: 1860143313739320919
+    second: Natural-no-bg_78
+  - first:
+      213: -214665328237850876
+    second: Natural-no-bg_79
+  - first:
+      213: -2653468251814152200
+    second: Natural-no-bg_80
+  - first:
+      213: -1677117791662945180
+    second: Natural-no-bg_81
+  - first:
+      213: 7551828322503007509
+    second: Natural-no-bg_82
+  - first:
+      213: -2157030111144467297
+    second: Natural-no-bg_83
+  - first:
+      213: -7493455077501850438
+    second: Natural-no-bg_84
+  - first:
+      213: 5277449796977562943
+    second: Natural-no-bg_85
+  - first:
+      213: -6514219019333413042
+    second: Natural-no-bg_86
+  - first:
+      213: 3665592267603418796
+    second: Natural-no-bg_87
+  - first:
+      213: 8231382942625078257
+    second: Natural-no-bg_88
+  - first:
+      213: -7001083458289259074
+    second: Natural-no-bg_89
+  - first:
+      213: 3674316989430803637
+    second: Natural-no-bg_90
+  - first:
+      213: 3280121982241820845
+    second: Natural-no-bg_91
+  - first:
+      213: 5675271187962201960
+    second: Natural-no-bg_92
+  - first:
+      213: 4996212131340954813
+    second: Natural-no-bg_93
+  - first:
+      213: 1394750302772094632
+    second: Natural-no-bg_94
+  - first:
+      213: -1777545258012517713
+    second: Natural-no-bg_95
+  - first:
+      213: 6215673164419038553
+    second: Natural-no-bg_96
+  - first:
+      213: -6349678130811864543
+    second: Natural-no-bg_97
+  - first:
+      213: -4032033421216967143
+    second: Natural-no-bg_98
+  - first:
+      213: -6996432084328163908
+    second: Natural-no-bg_99
+  - first:
+      213: 9026663904658611252
+    second: Natural-no-bg_100
+  - first:
+      213: 862818933099299588
+    second: Natural-no-bg_101
+  - first:
+      213: -2137833379769349035
+    second: Natural-no-bg_102
+  - first:
+      213: 6947722892612550214
+    second: Natural-no-bg_103
+  - first:
+      213: 3449066408667263328
+    second: Natural-no-bg_104
+  - first:
+      213: 5509732103863799435
+    second: Natural-no-bg_105
+  - first:
+      213: -875934901420370312
+    second: Natural-no-bg_106
+  - first:
+      213: -7759501757141333634
+    second: Natural-no-bg_107
+  - first:
+      213: -4142750902385067276
+    second: Natural-no-bg_108
+  - first:
+      213: -1501949279383199168
+    second: Natural-no-bg_109
+  - first:
+      213: 665961933110460482
+    second: Natural-no-bg_110
+  - first:
+      213: -7534136713826477490
+    second: Natural-no-bg_111
+  - first:
+      213: -240988088694187508
+    second: Natural-no-bg_112
+  - first:
+      213: -707131390533026565
+    second: Natural-no-bg_113
+  - first:
+      213: 8209731831443702425
+    second: Natural-no-bg_114
+  - first:
+      213: 7213092372957731865
+    second: Natural-no-bg_115
+  - first:
+      213: 8551611680865851037
+    second: Natural-no-bg_116
+  - first:
+      213: 3569173406678090125
+    second: Natural-no-bg_117
+  - first:
+      213: -3991163041690232759
+    second: Natural-no-bg_118
+  - first:
+      213: 482523033849167865
+    second: Natural-no-bg_119
+  - first:
+      213: -4692973287297838729
+    second: Natural-no-bg_120
+  - first:
+      213: -5108119398416786908
+    second: Natural-no-bg_121
+  - first:
+      213: -2162047056502770126
+    second: Natural-no-bg_122
+  - first:
+      213: 488920722120507796
+    second: Natural-no-bg_123
+  - first:
+      213: 8305955559835117477
+    second: Natural-no-bg_124
+  - first:
+      213: -8314607923496933292
+    second: Natural-no-bg_125
+  - first:
+      213: -4266975441041161872
+    second: Natural-no-bg_126
+  - first:
+      213: -5327821431582497295
+    second: Natural-no-bg_127
+  - first:
+      213: 2092926327719654962
+    second: Natural-no-bg_128
+  - first:
+      213: -3431683095586322403
+    second: Natural-no-bg_129
+  - first:
+      213: -5563309767478914873
+    second: Natural-no-bg_130
+  - first:
+      213: -4761399588670515612
+    second: Natural-no-bg_131
+  - first:
+      213: -3696625880078496394
+    second: Natural-no-bg_132
+  - first:
+      213: -5693804711205976523
+    second: Natural-no-bg_133
+  - first:
+      213: -1369609723182644597
+    second: Natural-no-bg_134
+  - first:
+      213: 8594393587699521349
+    second: Natural-no-bg_135
+  - first:
+      213: 424093475454987852
+    second: Natural-no-bg_136
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 10
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Natural-no-bg_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 121
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e57c91ffe4dd400800000000000000
+      internalID: 350523203560889942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_1
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 219
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294d826b3191e82e0800000000000000
+      internalID: -2121730801993722734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_2
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 225
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70af5f1ee91d7110800000000000000
+      internalID: 1260191981252878460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_3
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 222
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e406044010d7210800000000000000
+      internalID: 1332222182543085108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_4
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 219
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6334309c81464d30800000000000000
+      internalID: 4415288556653917038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_5
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 225
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2464608f389149d70800000000000000
+      internalID: 9048885605886740034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 222
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b822ca82bb8f788a0800000000000000
+      internalID: -6302795670756777333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_7
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 203
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae0f80d20add3100800000000000000
+      internalID: 89467273241104033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_8
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 219
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f830edb43e17d7570800000000000000
+      internalID: 8466048095570756495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_9
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 222
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c95f8593a4ec7830800000000000000
+      internalID: 4070379554476087749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_10
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 219
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba310ec54518e0e0800000000000000
+      internalID: -2240517425063707980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_11
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 222
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dad5b071c63aca40800000000000000
+      internalID: 5389180108549774039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_12
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 222
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb1446c0ab98abf0800000000000000
+      internalID: -312829059278824458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_13
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 222
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be07b2e618d0b940800000000000000
+      internalID: 5309981553474342584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_14
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 222
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d31666eb19199e00800000000000000
+      internalID: 1051899595587982290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_15
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 222
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbefe0d0934b4b40800000000000000
+      internalID: 5425504465357630430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_16
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 212
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c00512dbdb2f2d0800000000000000
+      internalID: -3246323761375343598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_17
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 212
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7503ae5292769cf10800000000000000
+      internalID: 2290475311922032727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_18
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 209
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b522ac54b0af4de0800000000000000
+      internalID: -1346681067051801168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_19
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 209
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415b91123d9f7ed80800000000000000
+      internalID: -8221327909552802540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_20
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 212
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aafee487394824790800000000000000
+      internalID: -7547324256606031958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_21
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 202
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0078057ad7bc350800000000000000
+      internalID: 6038057882984317121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_22
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 209
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff87b5b1561db8fb0800000000000000
+      internalID: -4644388358521652993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_23
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 212
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac25758062d60f70800000000000000
+      internalID: 9153234604674854059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_24
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 202
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dfb3fb223ce89860800000000000000
+      internalID: 7537033676634439633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_25
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 109
+        width: 34
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b156bab13de482780800000000000000
+      internalID: -8707623210911570661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_26
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 212
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82096056c11f9fb80800000000000000
+      internalID: -8360386128980307928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_27
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 200
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30015208a81e41f0800000000000000
+      internalID: -1058881752513052614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_28
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 212
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28124e49da970dc60800000000000000
+      internalID: 7840900737686315394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_29
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 200
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89c8898f29a42a30800000000000000
+      internalID: 4189659574997404042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_30
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 212
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e3da9731fd460d0800000000000000
+      internalID: -3430371741410705816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_31
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 116
+        width: 13
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781deeb7cd763d020800000000000000
+      internalID: 2365348425969357191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_32
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 212
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479e658930b0fbdb0800000000000000
+      internalID: -4774084969920796300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_33
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 202
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a7af5f2f90cac00800000000000000
+      internalID: 913115763562936974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_34
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 202
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92fcf7c9a154e0210800000000000000
+      internalID: 1301053322953740073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_35
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 199
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0e5d01ee2c8c5d0800000000000000
+      internalID: -3041967220548312869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_36
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 204
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ecdb376ddca48e0800000000000000
+      internalID: -1708326787685167496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_37
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 199
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57b7a5ab34c99fe0800000000000000
+      internalID: -1181697666746697893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_38
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 199
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15842b1b94b06570800000000000000
+      internalID: 8457958678470100255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_39
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 199
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade6702f4aac03a00800000000000000
+      internalID: 734309549045411546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_40
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 160
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec7c4ea08a7b3b80800000000000000
+      internalID: -8413996785712988952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_41
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 190
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df5f5636b1394ac0800000000000000
+      internalID: -3870507746082201646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_42
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 199
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad16ce0d1fa258b40800000000000000
+      internalID: 5441802942827749850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_43
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 179
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59328f9af7ec80db0800000000000000
+      internalID: -4825379953019706475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_44
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 195
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2b59912d20f4180800000000000000
+      internalID: -9129074818261077331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_45
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 195
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70384158b3a5fdf00800000000000000
+      internalID: 1143732042057679623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_46
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 187
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f08fb65b7685790800000000000000
+      internalID: -7541163547133735133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_47
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 190
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c57cbc43bcbdc30800000000000000
+      internalID: 4385322089792887862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_48
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 180
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2ef6e00e6987210800000000000000
+      internalID: 1330979578947035884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_49
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 194
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6788916e68cd2bb60800000000000000
+      internalID: 7760507579856947318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_50
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 189
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b484971afcba2860800000000000000
+      internalID: 7506019511289808057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_51
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 194
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5683439af9a4270800000000000000
+      internalID: 8235570417674773933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_52
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 103
+        width: 19
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5768cc5245deb13d0800000000000000
+      internalID: -3234730961668372875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_53
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 184
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb15a50f68a8c31f0800000000000000
+      internalID: -1063823099803577924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_54
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 179
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77db47ef3c1ef3e0800000000000000
+      internalID: -2018144522226378881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_55
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 184
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f8d30d866faa6d0800000000000000
+      internalID: -2978297273521434875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_56
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 169
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0278ecd4b91bec220800000000000000
+      internalID: 2508137323075372832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_57
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 174
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b504c508b71c171f0800000000000000
+      internalID: -1048844502021947301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_58
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 163
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c43aec59c7fbf40800000000000000
+      internalID: 5746448632406821953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_59
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 174
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5090125f780c060d0800000000000000
+      internalID: -3431531225890617083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_60
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 79
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d733ee45d600b2e80800000000000000
+      internalID: -8202461826748894339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_61
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 119
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c765ac92401c11230800000000000000
+      internalID: 3607877000125634172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_62
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 129
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee6bef7cca65e6b0800000000000000
+      internalID: -5267686762587918619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_63
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 119
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a40efcd1d890fa0800000000000000
+      internalID: -5833976683100616076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_64
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 123
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151067dc05aae6d70800000000000000
+      internalID: 9038348766200332625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_65
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 80
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa44f1130761f2480800000000000000
+      internalID: -8921887665681382225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_66
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 102
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38681125b4fb5da30800000000000000
+      internalID: 4239504954459522691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_67
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 105
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d1587045f10f850800000000000000
+      internalID: 6408656715512093982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_68
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 99
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b17458f35481930800000000000000
+      internalID: 4114114398724234041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_69
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 105
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a747a5904a6ee0ea0800000000000000
+      internalID: -5904528469230193542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_70
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 99
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd7030b8fb014180800000000000000
+      internalID: -9133005406594892295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_71
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 110
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc071f25e4bd0cdd0800000000000000
+      internalID: -2467731466353545013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_72
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 101
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec195e6821617f9a0800000000000000
+      internalID: -6199462093223783986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_73
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 101
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56b837c01783c5d0800000000000000
+      internalID: -3043440417040714149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_74
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 102
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28609a57534901d20800000000000000
+      internalID: 3247258288662316674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_75
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 101
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58272f4aa6493eff0800000000000000
+      internalID: -7999588569812347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_76
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 99
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cfc49bcd3ef9550800000000000000
+      internalID: 6169900551662009489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_77
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46927e63022c38b00800000000000000
+      internalID: 829720199982164324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_78
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 102
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e00c60d7e80d910800000000000000
+      internalID: 1860143313739320919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_79
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 102
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f4ac4750b550df0800000000000000
+      internalID: -214665328237850876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_80
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 91
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f737d30facfc2bd0800000000000000
+      internalID: -2653468251814152200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_81
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 91
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c4175114ea9b8e0800000000000000
+      internalID: -1677117791662945180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_82
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 92
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d968719db7dc860800000000000000
+      internalID: 7551828322503007509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_83
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 91
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94a967da80b012e0800000000000000
+      internalID: -2157030111144467297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_84
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 70
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abca72d1f46e10890800000000000000
+      internalID: -7493455077501850438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_85
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 92
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f351ec411a44d3940800000000000000
+      internalID: 5277449796977562943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_86
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 92
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47d983d058d895a0800000000000000
+      internalID: -6514219019333413042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_87
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 92
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae9be90fbcced230800000000000000
+      internalID: 3665592267603418796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_88
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 92
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb9061bc2fbb3270800000000000000
+      internalID: 8231382942625078257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_89
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 50
+        width: 16
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd2ec120b727de90800000000000000
+      internalID: -7001083458289259074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_90
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 71
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bca433a5dbcdf230800000000000000
+      internalID: 3674316989430803637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_91
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 82
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da059736095558d20800000000000000
+      internalID: 3280121982241820845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_92
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 81
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8670f7a931d92ce40800000000000000
+      internalID: 5675271187962201960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_93
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 40
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc231f567c165540800000000000000
+      internalID: 4996212131340954813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_94
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 49
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6691bb2062b5310800000000000000
+      internalID: 1394750302772094632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_95
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 39
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faadbf37104e457e0800000000000000
+      internalID: -1777545258012517713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_96
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 39
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95dff1d9fc1824650800000000000000
+      internalID: 6215673164419038553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_97
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a74eec16961e7a0800000000000000
+      internalID: -6349678130811864543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_98
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 39
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9161cdd47f65b08c0800000000000000
+      internalID: -4032033421216967143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_99
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 39
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb55976861ea7ee90800000000000000
+      internalID: -6996432084328163908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_100
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 20
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c5408fef6254d70800000000000000
+      internalID: 9026663904658611252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_101
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 49
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4038ddc8f3959fb00800000000000000
+      internalID: 862818933099299588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_102
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 33
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c00e92ed3e452e0800000000000000
+      internalID: -2137833379769349035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_103
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 40
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e350409254b6060800000000000000
+      internalID: 6947722892612550214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_104
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 20
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061385fef9b8ddf20800000000000000
+      internalID: 3449066408667263328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_105
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 49
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e0e5a1820867c40800000000000000
+      internalID: 5509732103863799435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_106
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 33
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876d87a19dd08d3f0800000000000000
+      internalID: -875934901420370312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_107
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 40
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7942937346b05490800000000000000
+      internalID: -7759501757141333634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_108
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 49
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fab866e00ef186c0800000000000000
+      internalID: -4142750902385067276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_109
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 39
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042e5bb8611082be0800000000000000
+      internalID: -1501949279383199168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_110
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 39
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2404bf889d8fd3900800000000000000
+      internalID: 665961933110460482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_111
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 50
+        width: 11
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ad42b839e517790800000000000000
+      internalID: -7534136713826477490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_112
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 39
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a58423c96d7acf0800000000000000
+      internalID: -240988088694187508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_113
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 39
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc30c13fb3cf26f0800000000000000
+      internalID: -707131390533026565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_114
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 50
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9924b6a8a93dee170800000000000000
+      internalID: 8209731831443702425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_115
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 39
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c993eeb4d0a1460800000000000000
+      internalID: 7213092372957731865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_116
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 72
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96171fe38d6da670800000000000000
+      internalID: 8551611680865851037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_117
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 52
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8181d69d40488130800000000000000
+      internalID: 3569173406678090125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_118
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 71
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948d2631c5a8c98c0800000000000000
+      internalID: -3991163041690232759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_119
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 61
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fff58c842442b600800000000000000
+      internalID: 482523033849167865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_120
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 51
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771173ed8a53fdeb0800000000000000
+      internalID: -4692973287297838729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_121
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 29
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ad51b98705c19b0800000000000000
+      internalID: -5108119398416786908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_122
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 9
+        width: 61
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236397938addef1e0800000000000000
+      internalID: -2162047056502770126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_123
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 29
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491025d6ecef8c600800000000000000
+      internalID: 488920722120507796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_124
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 29
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a72728239ea44370800000000000000
+      internalID: 8305955559835117477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_125
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 19
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458215175249c9c80800000000000000
+      internalID: -8314607923496933292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_126
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 19
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0710d6b9178a8c4c0800000000000000
+      internalID: -4266975441041161872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_127
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 29
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5efcfc2a6cf06b0800000000000000
+      internalID: -5327821431582497295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_128
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 19
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236fac008619b0d10800000000000000
+      internalID: 2092926327719654962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_129
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 29
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d184dd908663060d0800000000000000
+      internalID: -3431683095586322403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_130
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 19
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c055fdfd372bc2b0800000000000000
+      internalID: -5563309767478914873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_131
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 29
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4665a931d4c1cedb0800000000000000
+      internalID: -4761399588670515612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_132
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 19
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67dc76ef852f2bcc0800000000000000
+      internalID: -3696625880078496394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_133
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 29
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5364f1048ca8bf0b0800000000000000
+      internalID: -5693804711205976523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_134
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 19
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8207c8963b2efce0800000000000000
+      internalID: -1369609723182644597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_135
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 29
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54799b6de6b654770800000000000000
+      internalID: 8594393587699521349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Natural-no-bg_136
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 19
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e2e0cd4cea2e500800000000000000
+      internalID: 424093475454987852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Natural-no-bg_0: 350523203560889942
+      Natural-no-bg_1: -2121730801993722734
+      Natural-no-bg_10: -2240517425063707980
+      Natural-no-bg_100: 9026663904658611252
+      Natural-no-bg_101: 862818933099299588
+      Natural-no-bg_102: -2137833379769349035
+      Natural-no-bg_103: 6947722892612550214
+      Natural-no-bg_104: 3449066408667263328
+      Natural-no-bg_105: 5509732103863799435
+      Natural-no-bg_106: -875934901420370312
+      Natural-no-bg_107: -7759501757141333634
+      Natural-no-bg_108: -4142750902385067276
+      Natural-no-bg_109: -1501949279383199168
+      Natural-no-bg_11: 5389180108549774039
+      Natural-no-bg_110: 665961933110460482
+      Natural-no-bg_111: -7534136713826477490
+      Natural-no-bg_112: -240988088694187508
+      Natural-no-bg_113: -707131390533026565
+      Natural-no-bg_114: 8209731831443702425
+      Natural-no-bg_115: 7213092372957731865
+      Natural-no-bg_116: 8551611680865851037
+      Natural-no-bg_117: 3569173406678090125
+      Natural-no-bg_118: -3991163041690232759
+      Natural-no-bg_119: 482523033849167865
+      Natural-no-bg_12: -312829059278824458
+      Natural-no-bg_120: -4692973287297838729
+      Natural-no-bg_121: -5108119398416786908
+      Natural-no-bg_122: -2162047056502770126
+      Natural-no-bg_123: 488920722120507796
+      Natural-no-bg_124: 8305955559835117477
+      Natural-no-bg_125: -8314607923496933292
+      Natural-no-bg_126: -4266975441041161872
+      Natural-no-bg_127: -5327821431582497295
+      Natural-no-bg_128: 2092926327719654962
+      Natural-no-bg_129: -3431683095586322403
+      Natural-no-bg_13: 5309981553474342584
+      Natural-no-bg_130: -5563309767478914873
+      Natural-no-bg_131: -4761399588670515612
+      Natural-no-bg_132: -3696625880078496394
+      Natural-no-bg_133: -5693804711205976523
+      Natural-no-bg_134: -1369609723182644597
+      Natural-no-bg_135: 8594393587699521349
+      Natural-no-bg_136: 424093475454987852
+      Natural-no-bg_14: 1051899595587982290
+      Natural-no-bg_15: 5425504465357630430
+      Natural-no-bg_16: -3246323761375343598
+      Natural-no-bg_17: 2290475311922032727
+      Natural-no-bg_18: -1346681067051801168
+      Natural-no-bg_19: -8221327909552802540
+      Natural-no-bg_2: 1260191981252878460
+      Natural-no-bg_20: -7547324256606031958
+      Natural-no-bg_21: 6038057882984317121
+      Natural-no-bg_22: -4644388358521652993
+      Natural-no-bg_23: 9153234604674854059
+      Natural-no-bg_24: 7537033676634439633
+      Natural-no-bg_25: -8707623210911570661
+      Natural-no-bg_26: -8360386128980307928
+      Natural-no-bg_27: -1058881752513052614
+      Natural-no-bg_28: 7840900737686315394
+      Natural-no-bg_29: 4189659574997404042
+      Natural-no-bg_3: 1332222182543085108
+      Natural-no-bg_30: -3430371741410705816
+      Natural-no-bg_31: 2365348425969357191
+      Natural-no-bg_32: -4774084969920796300
+      Natural-no-bg_33: 913115763562936974
+      Natural-no-bg_34: 1301053322953740073
+      Natural-no-bg_35: -3041967220548312869
+      Natural-no-bg_36: -1708326787685167496
+      Natural-no-bg_37: -1181697666746697893
+      Natural-no-bg_38: 8457958678470100255
+      Natural-no-bg_39: 734309549045411546
+      Natural-no-bg_4: 4415288556653917038
+      Natural-no-bg_40: -8413996785712988952
+      Natural-no-bg_41: -3870507746082201646
+      Natural-no-bg_42: 5441802942827749850
+      Natural-no-bg_43: -4825379953019706475
+      Natural-no-bg_44: -9129074818261077331
+      Natural-no-bg_45: 1143732042057679623
+      Natural-no-bg_46: -7541163547133735133
+      Natural-no-bg_47: 4385322089792887862
+      Natural-no-bg_48: 1330979578947035884
+      Natural-no-bg_49: 7760507579856947318
+      Natural-no-bg_5: 9048885605886740034
+      Natural-no-bg_50: 7506019511289808057
+      Natural-no-bg_51: 8235570417674773933
+      Natural-no-bg_52: -3234730961668372875
+      Natural-no-bg_53: -1063823099803577924
+      Natural-no-bg_54: -2018144522226378881
+      Natural-no-bg_55: -2978297273521434875
+      Natural-no-bg_56: 2508137323075372832
+      Natural-no-bg_57: -1048844502021947301
+      Natural-no-bg_58: 5746448632406821953
+      Natural-no-bg_59: -3431531225890617083
+      Natural-no-bg_6: -6302795670756777333
+      Natural-no-bg_60: -8202461826748894339
+      Natural-no-bg_61: 3607877000125634172
+      Natural-no-bg_62: -5267686762587918619
+      Natural-no-bg_63: -5833976683100616076
+      Natural-no-bg_64: 9038348766200332625
+      Natural-no-bg_65: -8921887665681382225
+      Natural-no-bg_66: 4239504954459522691
+      Natural-no-bg_67: 6408656715512093982
+      Natural-no-bg_68: 4114114398724234041
+      Natural-no-bg_69: -5904528469230193542
+      Natural-no-bg_7: 89467273241104033
+      Natural-no-bg_70: -9133005406594892295
+      Natural-no-bg_71: -2467731466353545013
+      Natural-no-bg_72: -6199462093223783986
+      Natural-no-bg_73: -3043440417040714149
+      Natural-no-bg_74: 3247258288662316674
+      Natural-no-bg_75: -7999588569812347
+      Natural-no-bg_76: 6169900551662009489
+      Natural-no-bg_77: 829720199982164324
+      Natural-no-bg_78: 1860143313739320919
+      Natural-no-bg_79: -214665328237850876
+      Natural-no-bg_8: 8466048095570756495
+      Natural-no-bg_80: -2653468251814152200
+      Natural-no-bg_81: -1677117791662945180
+      Natural-no-bg_82: 7551828322503007509
+      Natural-no-bg_83: -2157030111144467297
+      Natural-no-bg_84: -7493455077501850438
+      Natural-no-bg_85: 5277449796977562943
+      Natural-no-bg_86: -6514219019333413042
+      Natural-no-bg_87: 3665592267603418796
+      Natural-no-bg_88: 8231382942625078257
+      Natural-no-bg_89: -7001083458289259074
+      Natural-no-bg_9: 4070379554476087749
+      Natural-no-bg_90: 3674316989430803637
+      Natural-no-bg_91: 3280121982241820845
+      Natural-no-bg_92: 5675271187962201960
+      Natural-no-bg_93: 4996212131340954813
+      Natural-no-bg_94: 1394750302772094632
+      Natural-no-bg_95: -1777545258012517713
+      Natural-no-bg_96: 6215673164419038553
+      Natural-no-bg_97: -6349678130811864543
+      Natural-no-bg_98: -4032033421216967143
+      Natural-no-bg_99: -6996432084328163908
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
