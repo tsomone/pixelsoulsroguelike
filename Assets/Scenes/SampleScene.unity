@@ -135,7 +135,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &118174110
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -581,7 +581,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1080312923
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -623,6 +623,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1250941870}
   - component: {fileID: 1250941871}
+  - component: {fileID: 1250941872}
   m_Layer: 0
   m_Name: MapGenerator
   m_TagString: Untagged
@@ -652,16 +653,39 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1250941869}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 15acf2b3484ac1a46b907dd394acc3a2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VoronoiRegionGenerator
-  mapWidth: 28
-  mapHeight: 28
-  regionSeedCount: 8
+  mapWidth: 50
+  mapHeight: 50
+  regionCount: 80
+  minRegionDistance: 4
+  borderSize: 5
+  useAStar: 1
+  pathWidth: 1
+  maxPathConnections: 3
+  connectAllRegions: 1
   tilemapVisualizer: {fileID: 1080312923}
   regionFiller: {fileID: 118174110}
+  connectionPoints: []
+  mstConnections: []
+--- !u!114 &1250941872
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1250941869}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03ea343df1e84f3597a0a10b5754e03d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapGenerator
+  mapWidth: 80
+  mapHeight: 80
+  regionCount: 80
 --- !u!1 &1634833240
 GameObject:
   m_ObjectHideFlags: 0
@@ -678,7 +702,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!156049354 &1634833241
 Grid:
   m_ObjectHideFlags: 0
