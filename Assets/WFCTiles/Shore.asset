@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Shore
   m_EditorClassIdentifier: Assembly-CSharp::WFCTile
   tileName: Shore
-  tileAsset: {fileID: 11400000, guid: 7f3baa7e565b4c748ada4f375546cab0, type: 2}
+  tileAsset: {fileID: 11400000, guid: 513321606fdae5b4e9a18ed0968a8a27, type: 2}
   up:
   - {fileID: 11400000}
   - {fileID: 11400000, guid: 53ed406dc028bbc4588787e4f6f3fda4, type: 2}

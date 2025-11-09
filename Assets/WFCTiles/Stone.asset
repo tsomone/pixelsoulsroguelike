@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e621088461c29fc48832043630f0597a, type: 3}
+  m_Name: Stone
+  m_EditorClassIdentifier: Assembly-CSharp::WFCTile
+  tileName: Stone
+  tileAsset: {fileID: 11400000, guid: 5c83aac2fccf12748bd605994faaecde, type: 2}
+  up:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: f541fc3f2091c2a4fb78f0586b22a674, type: 2}
+  - {fileID: 11400000, guid: c8ffe692acad86b4783c797ee456d687, type: 2}
+  down:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: f541fc3f2091c2a4fb78f0586b22a674, type: 2}
+  - {fileID: 11400000, guid: c8ffe692acad86b4783c797ee456d687, type: 2}
+  left:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: f541fc3f2091c2a4fb78f0586b22a674, type: 2}
+  - {fileID: 11400000, guid: c8ffe692acad86b4783c797ee456d687, type: 2}
+  right:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: f541fc3f2091c2a4fb78f0586b22a674, type: 2}
+  - {fileID: 11400000, guid: c8ffe692acad86b4783c797ee456d687, type: 2}

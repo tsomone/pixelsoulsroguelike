@@ -69,49 +69,49 @@ public class MapGeneratorBackup : MonoBehaviour
 
         if (regionMap == null) return;
 
-        // // Draw tiles colored by region
-        // for (int x = 0; x < mapWidth; x++)
-        // {
-        //     for (int y = 0; y < mapHeight; y++)
-        //     {
-        //         int region = regionMap[x, y];
-        //         Color c = regionColors[region];
-        //         using (Draw.WithColor(c))
-        //         {
-        //             Rect rect = new Rect(x, y, 1, 1);
-        //             Draw.xy.SolidRectangle(rect);
-        //         }
-        //     }
-        // }
-        //
-        // // Draw grid lines
-        // using (Draw.WithColor(new Color(0.3f, 0.3f, 0.3f, 1f)))
-        // {
-        //     for (int x = 0; x <= mapWidth; x++)
-        //         Draw.Line(new Vector3(x, 0, 0), new Vector3(x, mapHeight, 0));
-        //     for (int y = 0; y <= mapHeight; y++)
-        //         Draw.Line(new Vector3(0, y, 0), new Vector3(mapWidth, y, 0));
-        // }
-        //
-        // // Draw seed points
-        // using (Draw.WithColor(Color.red))
-        // {
-        //     foreach (var seed in seedPoints)
-        //     {
-        //         Vector3 center = new Vector3(seed.x + 0.5f, seed.y + 0.5f, 0);
-        //         Draw.Circle(center, Vector3.forward, 0.3f);
-        //     }
-        // }
+        // Draw tiles colored by region
+        for (int x = 0; x < mapWidth; x++)
+        {
+            for (int y = 0; y < mapHeight; y++)
+            {
+                int region = regionMap[x, y];
+                Color c = regionColors[region];
+                using (Draw.WithColor(c))
+                {
+                    Rect rect = new Rect(x, y, 1, 1);
+                    Draw.xy.SolidRectangle(rect);
+                }
+            }
+        }
+        
+        // Draw grid lines
+        using (Draw.WithColor(new Color(0.3f, 0.3f, 0.3f, 1f)))
+        {
+            for (int x = 0; x <= mapWidth; x++)
+                Draw.Line(new Vector3(x, 0, 0), new Vector3(x, mapHeight, 0));
+            for (int y = 0; y <= mapHeight; y++)
+                Draw.Line(new Vector3(0, y, 0), new Vector3(mapWidth, y, 0));
+        }
+        
+        // Draw seed points
+        using (Draw.WithColor(Color.red))
+        {
+            foreach (var seed in seedPoints)
+            {
+                Vector3 center = new Vector3(seed.x + 0.5f, seed.y + 0.5f, 0);
+                Draw.Circle(center, Vector3.forward, 0.3f);
+            }
+        }
 
-        // // Draw boundary corners
-        // using (Draw.WithColor(Color.blue))
-        // {
-        //     foreach (var corner in boundaryCorners)
-        //     {
-        //         Vector3 pos = new Vector3(corner.x, corner.y, 0);
-        //         Draw.Circle(pos, Vector3.forward, 0.25f);
-        //     }
-        // }
+        // Draw boundary corners
+        using (Draw.WithColor(Color.blue))
+        {
+            foreach (var corner in boundaryCorners)
+            {
+                Vector3 pos = new Vector3(corner.x, corner.y, 0);
+                Draw.Circle(pos, Vector3.forward, 0.25f);
+            }
+        }
 
         // Draw centroids
         if (centroids != null)
@@ -159,21 +159,21 @@ public class MapGeneratorBackup : MonoBehaviour
 
         // ConnectCentroids(centroids, edges);
 
-        // // Press SPACE to draw the next full path
-        // if (Keyboard.current.spaceKey.wasPressedThisFrame)
-        // {
-        //     StepOnePath();
-        // }
-        //
-        // // Always redraw all drawn tiles
-        // foreach (var t in drawnTiles)
-        // {
-        //     using (Draw.WithColor(Color.black))
-        //     {
-        //         Rect rect = new Rect(t.x, t.y, 1, 1);
-        //         Draw.xy.SolidRectangle(rect);
-        //     }
-        // }
+        // Press SPACE to draw the next full path
+        if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        {
+            StepOnePath();
+        }
+        
+        // Always redraw all drawn tiles
+        foreach (var t in drawnTiles)
+        {
+            using (Draw.WithColor(Color.black))
+            {
+                Rect rect = new Rect(t.x, t.y, 1, 1);
+                Draw.xy.SolidRectangle(rect);
+            }
+        }
 
 
         // var top = GetTopmostCentroid();

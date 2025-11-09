@@ -13,16 +13,20 @@ MonoBehaviour:
   m_Name: Water
   m_EditorClassIdentifier: Assembly-CSharp::WFCTile
   tileName: Water
-  tileAsset: {fileID: 11400000, guid: 7f3baa7e565b4c748ada4f375546cab0, type: 2}
+  tileAsset: {fileID: 11400000, guid: 327e6eba0347aba44bd514dab95bd78d, type: 2}
   up:
   - {fileID: 11400000}
   - {fileID: 11400000, guid: 36a7c642f8e615e4e9e55c9dcf3a3d53, type: 2}
+  - {fileID: 11400000, guid: c8ffe692acad86b4783c797ee456d687, type: 2}
   down:
   - {fileID: 11400000}
   - {fileID: 11400000, guid: 36a7c642f8e615e4e9e55c9dcf3a3d53, type: 2}
+  - {fileID: 11400000, guid: c8ffe692acad86b4783c797ee456d687, type: 2}
   left:
   - {fileID: 11400000}
   - {fileID: 11400000, guid: 36a7c642f8e615e4e9e55c9dcf3a3d53, type: 2}
+  - {fileID: 11400000, guid: c8ffe692acad86b4783c797ee456d687, type: 2}
   right:
   - {fileID: 11400000}
   - {fileID: 11400000, guid: 36a7c642f8e615e4e9e55c9dcf3a3d53, type: 2}
+  - {fileID: 11400000, guid: c8ffe692acad86b4783c797ee456d687, type: 2}

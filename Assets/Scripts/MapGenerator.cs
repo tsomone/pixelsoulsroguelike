@@ -18,11 +18,11 @@ public class MapGenerator : MonoBehaviour
 
     private Dictionary<int, Vector2> _centroids;
     private List<KeyValuePair<int, Vector2>> _sortedCentroids;
-    
+
     // Connected nodes
     private HashSet<(int, int)> _neighborEdges;
     private Dictionary<int, List<int>> _connectedNodes;
-    
+
     // Highlighting
     private int _currentHighlightIndex = -1;
 
@@ -33,22 +33,79 @@ public class MapGenerator : MonoBehaviour
 
     private IEnumerator GenerateMap()
     {
+        _regionMap = new int[mapWidth, mapHeight];
         _seedPoints = GenerateSeedsGrid();
         GenerateEuclideanVoronoi();
         _centroids = ComputeRegionCentroids(_regionMap);
-        
+
         // After computing centroids
         _sortedCentroids = _centroids.OrderByDescending(c => c.Value.y)
             .ToList();
-        
+
         // Generate connected nodes list
         _neighborEdges = FindRegionNeighbors(_regionMap);
         _connectedNodes = BuildConnectedNodesList();
-        
-        // Reset highlight index when regenerating
-        _currentHighlightIndex = -1;
-        
+
+        // Draw A* paths between all connected nodes
+        // DrawAllPaths();
+        GeneratePaths();
+
+        // // Reset highlight index when regenerating
+        // _currentHighlightIndex = -1;
+
         yield return null;
+    }
+
+    private void DrawAllPaths()
+    {
+        if (_centroids != null && _connectedNodes != null)
+        {
+            var pathfinder = new Pathfinder(_centroids, _connectedNodes);
+            HashSet<(int, int)> processedConnections = new HashSet<(int, int)>();
+
+            foreach (var centroid in _centroids)
+            {
+                int nodeKey = centroid.Key;
+
+                // Draw A* paths to ALL connected nodes
+                if (_connectedNodes.ContainsKey(nodeKey))
+                {
+                    foreach (int connectedNodeKey in _connectedNodes[nodeKey])
+                    {
+                        if (_centroids.ContainsKey(connectedNodeKey))
+                        {
+                            // Avoid drawing the same connection twice (A->B and B->A)
+                            int minKey = Mathf.Min(nodeKey, connectedNodeKey);
+                            int maxKey = Mathf.Max(nodeKey, connectedNodeKey);
+
+                            if (!processedConnections.Contains((minKey, maxKey)))
+                            {
+                                processedConnections.Add((minKey, maxKey));
+
+                                // Find A* path between connected centroids
+                                var path = pathfinder.FindPath(nodeKey, connectedNodeKey);
+
+                                if (path.Count > 1)
+                                {
+                                    // Set ALL path positions to -1 in region map
+                                    foreach (var pathPoint in path)
+                                    {
+                                        int x = Mathf.RoundToInt(pathPoint.x);
+                                        int y = Mathf.RoundToInt(pathPoint.y);
+
+                                        // Make sure coordinates are within bounds
+                                        if (x >= 0 && x < mapWidth && y >= 0 && y < mapHeight)
+                                        {
+                                            _regionMap[x, y] = -1;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
     }
 
     private void Update()
@@ -57,20 +114,21 @@ public class MapGenerator : MonoBehaviour
         {
             StartCoroutine(GenerateMap());
         }
-        
-        if (Keyboard.current.spaceKey.wasPressedThisFrame)
-        {
-            if (_sortedCentroids != null && _sortedCentroids.Count > 0)
-            {
-                _currentHighlightIndex++;
-                if (_currentHighlightIndex >= _sortedCentroids.Count)
-                {
-                    _currentHighlightIndex = 0; // Loop back to start
-                }
-                
-                Debug.Log($"Highlighting Node {_sortedCentroids[_currentHighlightIndex].Key} at position {_sortedCentroids[_currentHighlightIndex].Value}");
-            }
-        }
+
+        // if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        // {
+        //     if (_sortedCentroids != null && _sortedCentroids.Count > 0)
+        //     {
+        //         _currentHighlightIndex++;
+        //         if (_currentHighlightIndex >= _sortedCentroids.Count)
+        //         {
+        //             _currentHighlightIndex = 0; // Loop back to start
+        //         }
+        //
+        //         Debug.Log(
+        //             $"Highlighting Node {_sortedCentroids[_currentHighlightIndex].Key} at position {_sortedCentroids[_currentHighlightIndex].Value}");
+        //     }
+        // }
 
         if (_regionMap == null) return;
 
@@ -80,7 +138,19 @@ public class MapGenerator : MonoBehaviour
             for (int y = 0; y < mapHeight; y++)
             {
                 int region = _regionMap[x, y];
-                Color c = _regionColors[region];
+                Color c;
+
+                if (region == -1)
+                {
+                    // Path tiles - use white color
+                    c = Color.yellow;
+                }
+                else
+                {
+                    // c = _regionColors[region];
+                    c = Color.black;
+                }
+
                 using (Draw.WithColor(c))
                 {
                     Rect rect = new Rect(x, y, 1, 1);
@@ -101,34 +171,59 @@ public class MapGenerator : MonoBehaviour
                 }
             }
         }
-        
-        // Draw highlighted centroid and its connected nodes
-        if (_currentHighlightIndex >= 0 && _sortedCentroids != null && _currentHighlightIndex < _sortedCentroids.Count)
+    }
+
+    private void GeneratePaths()
+    {
+        HashSet<(int, int)> processedConnections = new HashSet<(int, int)>();
+
+        foreach (var centroid in _centroids)
         {
-            int highlightedNodeKey = _sortedCentroids[_currentHighlightIndex].Key;
-            Vector2 highlightPos = _sortedCentroids[_currentHighlightIndex].Value;
-            
-            // Draw highlighted centroid
-            using (Draw.WithColor(Color.black))
+            int nodeKey = centroid.Key;
+            Vector2 nodePos = centroid.Value;
+
+            if (_connectedNodes.TryGetValue(nodeKey, out List<int> connected))
             {
-                Vector3 pos = new Vector3(highlightPos.x, highlightPos.y, 0);
-                Rect rect = new Rect(pos.x - 1f, pos.y - 1f, 2f, 2f);
-                Draw.xy.SolidRectangle(rect);
-            }
-            
-            // Draw connected nodes
-            if (_connectedNodes.ContainsKey(highlightedNodeKey))
-            {
-                using (Draw.WithColor(Color.cyan))
-                {
-                    foreach (int connectedNodeKey in _connectedNodes[highlightedNodeKey])
+                // Sort connected nodes by distance
+                var closest = connected
+                    .Select(id => new
                     {
-                        if (_centroids.ContainsKey(connectedNodeKey))
+                        id,
+                        dist = Vector2.Distance(nodePos, _centroids[id])
+                    })
+                    .OrderBy(x => x.dist)
+                    .Take(2) // keep only 2 closest
+                    .ToList();
+
+                foreach (var c in closest)
+                {
+                    int minKey = Mathf.Min(nodeKey, c.id);
+                    int maxKey = Mathf.Max(nodeKey, c.id);
+
+                    if (!processedConnections.Contains((minKey, maxKey)))
+                    {
+                        processedConnections.Add((minKey, maxKey));
+
+                        // Convert centroids to tile indices
+                        int x0 = Mathf.RoundToInt(nodePos.x - 0.5f);
+                        int y0 = Mathf.RoundToInt(nodePos.y - 0.5f);
+                        int x1 = Mathf.RoundToInt(_centroids[c.id].x - 0.5f);
+                        int y1 = Mathf.RoundToInt(_centroids[c.id].y - 0.5f);
+
+                        // Bounds check
+                        if (x0 >= 0 && x0 < mapWidth && y0 >= 0 && y0 < mapHeight &&
+                            x1 >= 0 && x1 < mapWidth && y1 >= 0 && y1 < mapHeight)
                         {
-                            Vector2 connectedPos = _centroids[connectedNodeKey];
-                            Vector3 pos = new Vector3(connectedPos.x, connectedPos.y, 0);
-                            Rect rect = new Rect(pos.x - 1f, pos.y - 1f, 2f, 2f);
-                            Draw.xy.SolidRectangle(rect);
+                            // Path between the centroids
+                            var result = ArrayPathfinder.FindPath(_regionMap, x0, y0, x1, y1);
+
+                            if (result.Success)
+                            {
+                                foreach (var (x, y) in result.Path)
+                                {
+                                    _regionMap[x, y] = -1; // mark path
+                                }
+                            }
                         }
                     }
                 }
@@ -162,7 +257,8 @@ public class MapGenerator : MonoBehaviour
                     Mathf.RoundToInt(gy * cellH + Random.Range(0f, cellH)),
                     0, mapHeight - 1);
 
-                seeds.Add(new Vector2Int(x, y));
+                var seed = new Vector2Int(x, y);
+                seeds.Add(seed);
             }
         }
 
@@ -229,12 +325,23 @@ public class MapGenerator : MonoBehaviour
         Dictionary<int, Vector2> centroids = new Dictionary<int, Vector2>();
         foreach (var kv in sum)
         {
-            centroids[kv.Key] = kv.Value / count[kv.Key];
+            Vector2 centroid = kv.Value / count[kv.Key];
+            centroids[kv.Key] = centroid;
+
+            // ✅ convert to array index (round to nearest tile)
+            int cx = Mathf.RoundToInt(centroid.x - 0.5f);
+            int cy = Mathf.RoundToInt(centroid.y - 0.5f);
+
+            // ✅ bounds check before writing
+            if (cx >= 0 && cx < w && cy >= 0 && cy < h)
+            {
+                regionMap[cx, cy] = -1;
+            }
         }
 
         return centroids;
     }
-    
+
     private HashSet<(int, int)> FindRegionNeighbors(int[,] regionMap)
     {
         int w = regionMap.GetLength(0);
@@ -263,23 +370,23 @@ public class MapGenerator : MonoBehaviour
 
         return edges;
     }
-    
+
     private Dictionary<int, List<int>> BuildConnectedNodesList()
     {
         Dictionary<int, List<int>> connectedNodes = new Dictionary<int, List<int>>();
-        
+
         // Initialize all centroids with empty connection lists
         foreach (var centroid in _centroids.Keys)
         {
             connectedNodes[centroid] = new List<int>();
         }
-        
+
         // Build the adjacency list from neighbor edges
         foreach (var edge in _neighborEdges)
         {
             int regionA = edge.Item1;
             int regionB = edge.Item2;
-            
+
             // Add bidirectional connections
             if (connectedNodes.ContainsKey(regionA) && connectedNodes.ContainsKey(regionB))
             {
@@ -287,15 +394,15 @@ public class MapGenerator : MonoBehaviour
                 connectedNodes[regionB].Add(regionA);
             }
         }
-        
+
         // Print the connected nodes list for debugging
-        Debug.Log("=== Connected Nodes List ===");
-        foreach (var node in connectedNodes.Keys.OrderBy(x => x))
-        {
-            string connections = string.Join(", ", connectedNodes[node].OrderBy(x => x));
-            Debug.Log($"Node {node}: [{connections}]");
-        }
-        
+        // Debug.Log("=== Connected Nodes List ===");
+        // foreach (var node in connectedNodes.Keys.OrderBy(x => x))
+        // {
+        //     string connections = string.Join(", ", connectedNodes[node].OrderBy(x => x));
+        //     Debug.Log($"Node {node}: [{connections}]");
+        // }
+
         return connectedNodes;
     }
 }

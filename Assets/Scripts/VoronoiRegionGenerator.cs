@@ -567,7 +567,7 @@ public class VoronoiRegionGenerator : MonoBehaviour
         }
         
         // Draw start markers
-        using (Draw.WithColor(Color.purple))
+        using (Draw.WithColor(Color.green))
         {
             foreach (var connection in pathConnections)
             {

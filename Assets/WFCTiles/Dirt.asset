@@ -10,27 +10,27 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e621088461c29fc48832043630f0597a, type: 3}
-  m_Name: Road
+  m_Name: Dirt
   m_EditorClassIdentifier: Assembly-CSharp::WFCTile
-  tileName: Road
-  tileAsset: {fileID: 11400000, guid: d18e221753fbf0f4eabee19d2b97c9ea, type: 2}
+  tileName: Dirt
+  tileAsset: {fileID: 11400000, guid: 15e1d71cc762e2b4cb5bd2ad9c24d7f2, type: 2}
   up:
   - {fileID: 11400000}
+  - {fileID: 11400000, guid: 53ed406dc028bbc4588787e4f6f3fda4, type: 2}
   - {fileID: 11400000, guid: f541fc3f2091c2a4fb78f0586b22a674, type: 2}
   - {fileID: 11400000, guid: d5fc234ea9b2e304bac3050c9a34b41e, type: 2}
-  - {fileID: 11400000, guid: 1eaf17cd015e8d446be23c67b4e86f20, type: 2}
   down:
   - {fileID: 11400000}
+  - {fileID: 11400000, guid: 53ed406dc028bbc4588787e4f6f3fda4, type: 2}
   - {fileID: 11400000, guid: f541fc3f2091c2a4fb78f0586b22a674, type: 2}
   - {fileID: 11400000, guid: d5fc234ea9b2e304bac3050c9a34b41e, type: 2}
-  - {fileID: 11400000, guid: 1eaf17cd015e8d446be23c67b4e86f20, type: 2}
   left:
   - {fileID: 11400000}
+  - {fileID: 11400000, guid: 53ed406dc028bbc4588787e4f6f3fda4, type: 2}
   - {fileID: 11400000, guid: f541fc3f2091c2a4fb78f0586b22a674, type: 2}
   - {fileID: 11400000, guid: d5fc234ea9b2e304bac3050c9a34b41e, type: 2}
-  - {fileID: 11400000, guid: 1eaf17cd015e8d446be23c67b4e86f20, type: 2}
   right:
   - {fileID: 11400000}
+  - {fileID: 11400000, guid: 53ed406dc028bbc4588787e4f6f3fda4, type: 2}
   - {fileID: 11400000, guid: f541fc3f2091c2a4fb78f0586b22a674, type: 2}
   - {fileID: 11400000, guid: d5fc234ea9b2e304bac3050c9a34b41e, type: 2}
-  - {fileID: 11400000, guid: 1eaf17cd015e8d446be23c67b4e86f20, type: 2}
